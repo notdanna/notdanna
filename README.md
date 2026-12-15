@@ -8,15 +8,11 @@ name = "dam"
 
 [self]
 age = 22
-locale = "la-latin1"
 
 [langs]
 fav = "Rust"
 most_used = "TypeScript"
 
-[os]
-kernel = ["linux-zen", "XNU"]
-flavor = ["Arch-Linux", "MacOS"]
 ```
 
 ## Skills
