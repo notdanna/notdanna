@@ -47,7 +47,7 @@ I enjoy building end-to-end software — from distributed backends, ML pipelines
 | :--- | :--- | :--- | :---: |
 | [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils/pull/484) | Added full-text preview sidebar to clipboard quick panel (macOS) | Swift | ![Merged](https://img.shields.io/badge/PR-Merged-8957e5?style=flat-square) |
 | [YashwanthKamireddi/Skykeep](https://github.com/YashwanthKamireddi/Skykeep/pull/37) | Material 3 Reminders, Quick Reminder & Agenda Android home screen widgets | Rust · Android | ![Merged](https://img.shields.io/badge/PR-Merged-8957e5?style=flat-square) |
-| [crabrowser/cra](https://github.com/crabrowser/cra/pull/2412) | On-device translation for selected text from the page context menu | Swift | ![Open](https://img.shields.io/badge/PR-Open-238636?style=flat-square) |
+| [crabrowser/cra](https://github.com/crabrowser/cra/pull/2412) | On-device translation for selected text from the page context menu | Swift | ![Open](https://img.shields.io/badge/PR-Merged-8957e5?style=flat-square) |
 
 ---
 
