@@ -2,8 +2,6 @@
   <img src="https://github.com/notdanna/notdanna/blob/main/danna.gif?raw=true" width="42%" alt="dam banner" />
 </p>
 
-<h1 align="center">Hi, I'm Damián (dam)</h1>
-
 <p align="center">
   <b>Software Engineer · Systems Engineering Student @ ESCOM, IPN (CDMX)</b><br />
   Backend Architecture · Machine Learning &amp; Data · Cloud · Native &amp; Open Source
@@ -32,7 +30,7 @@ location = "Mexico City, MX"
 
 [focus]
 core = ["Backend & Microservices", "Machine Learning & Data", "Cloud & DevOps"]
-exploring = ["Native macOS (Swift)", "Systems Programming (Rust / C)", "Offline-first Mobile"]
+exploring = ["Systems Programming (Rust / C)", "Offline-first Mobile"]
 
 [langs]
 fav = "Rust"
@@ -53,15 +51,6 @@ I enjoy building end-to-end software — from distributed backends, ML pipelines
 
 ---
 
-### Featured Projects & Collaborations
-
-#### Phytosanitary & Bark Beetle Monitoring Platform ([sheets-tt](https://github.com/sheets-tt))
-Multi-repository platform for early detection and monitoring of bark beetles under `NOM-019-SEMARNAT-2017`:
-- **[mbl-sheet](https://github.com/sheets-tt/mbl-sheet)** — Offline-first Android app (`Kotlin`, `Jetpack Compose`, `TFLite`, `OpenCV`, `MapLibre`)
-- **[bkn-sheet](https://github.com/sheets-tt/bkn-sheet)** — Centralized REST API & AI inference microservice (`Java 21`, `Micronaut 4`, `PostgreSQL`, `FastAPI`, `EfficientNet-B3`, `AWS Lambda`)
-- **[f-sheet](https://github.com/sheets-tt/f-sheet)** — Web monitoring dashboard SPA (`React 19`, `TypeScript`, `Vite`, `MapLibre GL`, `D3.js`)
-- **[b-sheet](https://github.com/sheets-tt/b-sheet)** — Serverless backend for queries & S3 evidence presigning (`Java 25`, `Micronaut 5`, `PostgreSQL`, `AWS Lambda`)
-
 #### Personal & Open-Source Work
 | Repository | Description | Tech |
 | :--- | :--- | :--- |
@@ -69,12 +58,9 @@ Multi-repository platform for early detection and monitoring of bark beetles und
 | [swapk](https://github.com/notdanna/swapk) | Instant macOS desktop space switcher in the menu bar via trackpad swipe or shortcuts | C · Objective-C |
 | [hypr.dots](https://github.com/notdanna/hypr.dots) | Hyprland dotfiles and Linux desktop setup *(★84)* | CSS · Shell · Linux |
 | [Introduction-to-cryptography](https://github.com/notdanna/Introduction-to-cryptography) | Cryptography algorithms and lab implementations | C++ · Python |
-| [linux-livewallpaper](https://github.com/notdanna/linux-livewallpaper) | Lightweight animated wallpaper utility for Xorg | C · X11 · Imlib2 |
-| [LexicalAnalyzer.ts](https://github.com/notdanna/LexicalAnalyzer.ts) | Web-based lexical analyzer ([live demo](https://lexical-analyzer-ts.vercel.app/)) | TypeScript |
 
 #### Other Collaborations
 - **[keincarrillo/LiteratureRetrieval](https://github.com/keincarrillo/LiteratureRetrieval)** — Information retrieval system for searching passages in public-domain literary works (`Python`, `HTML`, `Makefile`)
-- **[ForMyke/F_ETS](https://github.com/ForMyke/F_ETS)** — Cross-platform mobile app (`Flutter`, `Dart`)
 - **[Richyms/KOALM](https://github.com/Richyms/KOALM)** — Collaborative Android project (`Kotlin`)
 
 ---
