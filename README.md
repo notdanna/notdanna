@@ -23,9 +23,7 @@
 ### About Me
 
 ```toml
-name = "Damián Franco Rayas"
-alias = "dam"
-education = "B.S. Computer Systems Engineering — ESCOM, IPN"
+name = "dam"
 location = "Mexico City, MX"
 
 [focus]
