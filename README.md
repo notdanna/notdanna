@@ -24,7 +24,6 @@
 
 ```toml
 name = "dam"
-location = "Mexico City, MX"
 
 [focus]
 core = ["Backend & Microservices", "Machine Learning & Data", "Cloud & DevOps"]
