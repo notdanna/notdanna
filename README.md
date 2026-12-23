@@ -8,9 +8,6 @@
 </p>
 
 <p align="center">
-  <a href="mailto:im@dam.us.kg">
-    <img src="https://img.shields.io/badge/Email-im%40dam.us.kg-181717?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
   <a href="https://www.linkedin.com/in/angeldamianfr">
     <img src="https://img.shields.io/badge/LinkedIn-angeldamianfr-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </p>
@@ -23,8 +20,8 @@
 name = "dam"
 
 [focus]
-core = ["Backend & Microservices", "Machine Learning & Data", "Cloud & DevOps"]
-exploring = ["Systems Programming (Rust / C)", "Offline-first Mobile"]
+core = ["Backend", "ML & Data", "Cloud & DevOps"]
+exploring = ["Systems Programming (Rust / C)"]
 
 [langs]
 fav = "Rust"
