@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>Software Engineer · Systems Engineering Student @ ESCOM, IPN (CDMX)</b><br />
+  <b>Software Engineer</b><br />
   Backend Architecture · Machine Learning &amp; Data · Cloud · Native &amp; Open Source
 </p>
 
