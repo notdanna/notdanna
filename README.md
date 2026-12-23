@@ -13,9 +13,6 @@
   </a>
   <a href="https://www.linkedin.com/in/angeldamianfr">
     <img src="https://img.shields.io/badge/LinkedIn-angeldamianfr-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <img src="https://img.shields.io/badge/Location-CDMX%2C%20M%C3%A9xico-2EA44F?style=flat-square" alt="Location" />
-  <img src="https://img.shields.io/badge/Languages-ES%20(Native)%20%7C%20EN%20(B2)%20%7C%20JA%20(A1)-555555?style=flat-square" alt="Languages" />
 </p>
 
 ---
